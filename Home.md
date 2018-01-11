@@ -5,7 +5,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Jupyter Notebooks](http://jupyter.org/)<br>
 [A Github Account](http://github.com)<br>
 
-## Useful support tooks
+## Useful support tools
 [RStudio](https://www.rstudio.com/): A better interactive environment than the R console<br>
 [GitKraken](https://www.gitkraken.com/): A GUI interface for Github.<br>
 
