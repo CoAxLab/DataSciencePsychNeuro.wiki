@@ -12,3 +12,4 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 ## Useful tutorials
 [Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
 [Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
+[Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE)<br>
