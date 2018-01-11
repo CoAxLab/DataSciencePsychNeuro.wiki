@@ -8,3 +8,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 ## Useful support tooks
 [RStudio](https://www.rstudio.com/): A better interactive environment than the R console<br>
 [GitKraken](https://www.gitkraken.com/): A GUI interface for Github.<br>
+
+## Useful tutorials
+[Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)
+[Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)
