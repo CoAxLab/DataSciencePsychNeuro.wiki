@@ -15,3 +15,4 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
 [Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE)<br>
 [Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
+[Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
