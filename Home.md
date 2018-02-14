@@ -16,3 +16,4 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE)<br>
 [Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
+[Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
