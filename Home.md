@@ -17,3 +17,4 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
+[Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
