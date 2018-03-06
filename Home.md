@@ -9,6 +9,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [RStudio](https://www.rstudio.com/): A better interactive environment than the R console<br>
 [GitKraken](https://www.gitkraken.com/): A GUI interface for Github.<br>
 [Jupyter Themes](https://github.com/dunovank/jupyter-themes): Spruce up your notebook style. Pure aesthetics. 
+[Latex Math Symbols Cheatsheet](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
 
 ## Useful tutorials
 [Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
