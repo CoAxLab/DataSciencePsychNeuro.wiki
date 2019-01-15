@@ -12,6 +12,8 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Latex Math Symbols Cheatsheet](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
 
 ## Useful tutorials
+[Learn R in R using swirl](https://swirlstats.com/)
+[How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)
 [Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
 [Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
 [Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE)<br>
@@ -20,6 +22,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
 [Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
 [How to Teach Programming (and Other Things)](http://third-bit.com/teaching/)<br>
+
 
 ## Useful online books
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
