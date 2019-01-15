@@ -12,8 +12,8 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Latex Math Symbols Cheatsheet](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
 
 ## Useful tutorials
-[Learn R in R using swirl](https://swirlstats.com/)
-[How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)
+[Learn R in R using swirl](https://swirlstats.com/)<br>
+[How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
 [Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
 [Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
 [Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE)<br>
