@@ -20,3 +20,6 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
 [Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
 [How to Teach Programming (and Other Things)](http://third-bit.com/teaching/)<br>
+
+## Useful online books
+[Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
