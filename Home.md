@@ -16,7 +16,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
 [Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
 [Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
-[Interacting with the Open Science Framework in R](https://centerforopenscience.github.io/osfr/)
+[Interacting with the Open Science Framework in R](https://centerforopenscience.github.io/osfr/)<br>
 [Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE)<br>
 [Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
