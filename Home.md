@@ -27,7 +27,8 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 
 
 ## Useful online books
-[Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
+[Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)<br>
+[A whirlwind tour of Python](https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf)
 
 ## Advice
 [On how to learn hard things](https://jvns.ca/blog/2018/09/01/learning-skills-you-can-practice/)
