@@ -22,6 +22,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Math for statistics, generally](https://newonlinecourses.science.psu.edu/statprogram/reviews/matrix-algebra)<br>
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
+[Calculus from a statistics perspective](https://arxiv.org/pdf/1406.2731.pdf)<br>
 [Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
 [How to Teach Programming (and Other Things)](http://third-bit.com/teaching/)<br>
 [More on reproducible and collaborative data science (in Python this time)](https://berkeley-stat159-f17.github.io/stat159-f17/index.html)<br>
