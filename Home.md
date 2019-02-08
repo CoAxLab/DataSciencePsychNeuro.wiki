@@ -12,21 +12,25 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Latex Math Symbols Cheatsheet](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
 
 ## Useful tutorials
-[Learn R in R using swirl](https://swirlstats.com/): Learn how to use R using a package in R. Many tutorials available with topics ranging from [introductory programming](http://swirlstats.com/scn/rprog.html) to [statistical inference](http://swirlstats.com/scn/statinf.html).<br>
-[How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
-[Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
-[Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
-[Interacting with the Open Science Framework in R](https://centerforopenscience.github.io/osfr/)<br>
-[Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE) | [The git parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html)<br>
-[Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
+### Math 
 [Math for statistics, generally](https://newonlinecourses.science.psu.edu/statprogram/reviews/matrix-algebra)<br>
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
 [Calculus from a statistics perspective](https://arxiv.org/pdf/1406.2731.pdf)<br>
-[Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
+### Programming and version control 
+[How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
+[Learn R in R using swirl](https://swirlstats.com/): Learn how to use R using a package in R. <br>
+[Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
+[Interacting with the Open Science Framework in R](https://centerforopenscience.github.io/osfr/)<br>
+[Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE) | [The git parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html)<br>
+[Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
+[Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
 [How to Teach Programming (and Other Things)](http://third-bit.com/teaching/)<br>
 [More on reproducible and collaborative data science (in Python this time)](https://berkeley-stat159-f17.github.io/stat159-f17/index.html)<br>
+### Data Visualization
+[Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
 [How to plot neuroimaging data using ggplot with ggBrain](https://github.com/aaronjfisher/ggBrain)<br>
+
 
 ## Useful online books
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)<br>
