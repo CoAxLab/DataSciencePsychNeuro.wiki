@@ -12,11 +12,13 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Latex Math Symbols Cheatsheet](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
 
 ## Useful tutorials
+
 ### Math 
 [Math for statistics, generally](https://newonlinecourses.science.psu.edu/statprogram/reviews/matrix-algebra)<br>
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
 [Calculus from a statistics perspective](https://arxiv.org/pdf/1406.2731.pdf)<br>
+
 ### Programming and version control 
 [How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
 [Learn R in R using swirl](https://swirlstats.com/): Learn how to use R using a package in R. <br>
@@ -27,6 +29,8 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
 [How to Teach Programming (and Other Things)](http://third-bit.com/teaching/)<br>
 [More on reproducible and collaborative data science (in Python this time)](https://berkeley-stat159-f17.github.io/stat159-f17/index.html)<br>
+[MCMC without all the bullshit](https://jeremykun.com/2015/04/06/markov-chain-monte-carlo-without-all-the-bullshit/)<br>
+
 ### Data Visualization
 [Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
 [How to plot neuroimaging data using ggplot with ggBrain](https://github.com/aaronjfisher/ggBrain)<br>
