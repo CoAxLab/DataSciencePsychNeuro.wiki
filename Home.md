@@ -13,15 +13,15 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 
 ## Useful tutorials
 
+### Getting R working with Jupyter Notebooks
+[Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
+(Note: Do **not** use the second method via Conda).
+
 ### Math 
 [Math for statistics, generally](https://newonlinecourses.science.psu.edu/statprogram/reviews/matrix-algebra)<br>
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
 [Calculus from a statistics perspective](https://arxiv.org/pdf/1406.2731.pdf)<br>
-
-# Getting R working with Jupyter Notebooks
-[Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
-(Note: Do **not** use the second method via Conda).
 
 ### Programming and version control 
 [How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
