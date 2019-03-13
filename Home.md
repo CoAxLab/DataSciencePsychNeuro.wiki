@@ -19,13 +19,16 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
 [Calculus from a statistics perspective](https://arxiv.org/pdf/1406.2731.pdf)<br>
 
+# Getting R working with Jupyter Notebooks
+[Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
+(Note: Do **not** use the second method via Conda).
+
 ### Programming and version control 
 [How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
 [Learn R in R using swirl](https://swirlstats.com/): Learn how to use R using a package in R. <br>
 [Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
 [Interacting with the Open Science Framework in R](https://centerforopenscience.github.io/osfr/)<br>
 [Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE) | [The git parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html)<br>
-[Jupyter And R Markdown: Notebooks With R](https://www.datacamp.com/community/blog/jupyter-notebook-r)<br>
 [Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
 [How to Teach Programming (and Other Things)](http://third-bit.com/teaching/)<br>
 [More on reproducible and collaborative data science (in Python this time)](https://berkeley-stat159-f17.github.io/stat159-f17/index.html)<br>
