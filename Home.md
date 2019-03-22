@@ -29,6 +29,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Video tutorial for how to integrate R with Jupyter](https://www.youtube.com/watch?v=SXBxKe8sK6I)<br>
 [Interacting with the Open Science Framework in R](https://centerforopenscience.github.io/osfr/)<br>
 [Video tutorial for Github](https://www.youtube.com/watch?v=0fKg7e37bQE) | [The git parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html)<br>
+[Solutions to common git errors](https://blog.plover.com/prog/git-ff-error.html)<br>
 [Markdown text cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br>
 [How to Teach Programming (and Other Things)](http://third-bit.com/teaching/)<br>
 [More on reproducible and collaborative data science (in Python this time)](https://berkeley-stat159-f17.github.io/stat159-f17/index.html)<br>
