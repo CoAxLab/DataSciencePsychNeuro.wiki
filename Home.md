@@ -36,6 +36,8 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [MCMC without all the bullshit](https://jeremykun.com/2015/04/06/markov-chain-monte-carlo-without-all-the-bullshit/)<br>
 [More on cross-validation best practices](https://lagunita.stanford.edu/c4x/HumanitiesScience/StatLearning/asset/cv_boot.pdf)<br> 
 [Mixed modeling resources](https://joelemartinez.com/2015/07/14/mixed-effect-models/)<br>
+[Summary Tools in R](https://cran.r-project.org/web/packages/summarytools/vignettes/Introduction.html)
+
 
 ### Data Visualization
 [Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
