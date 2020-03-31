@@ -22,6 +22,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Linear algebra review](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf)<br>
 [Calculus cheatsheet](http://tutorial.math.lamar.edu/pdf/Calculus_Cheat_Sheet_All.pdf)<br>
 [Calculus from a statistics perspective](https://arxiv.org/pdf/1406.2731.pdf)<br>
+[Primer on principal component analysis](https://towardsdatascience.com/a-one-stop-shop-for-principal-component-analysis-5582fb7e0a9c)<br>
 
 ### Programming and version control 
 [How to use a command line](http://rik.smith-unna.com/command_line_bootcamp/?id=7vpcf5yogw3)<br>
