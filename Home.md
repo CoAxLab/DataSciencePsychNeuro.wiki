@@ -44,6 +44,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [Advice for visualizing 2-way interactions](https://sakaluk.wordpress.com/2015/08/27/6-make-it-pretty-plotting-2-way-interactions-with-ggplot2/#APA)<br>
 [How to plot neuroimaging data using ggplot with ggBrain](https://github.com/aaronjfisher/ggBrain)<br>
 [A ggplot2 tutorial for beautiful plotting in r ](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/)<br>
+[A cheat sheet of ggplot2 commands for quick reference](https://rstudio.com/wp-content/uploads/2016/11/ggplot2-cheatsheet-2.1.pdf)<br>
 
 ## Useful online books
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)<br>
