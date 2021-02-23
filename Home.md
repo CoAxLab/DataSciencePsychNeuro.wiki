@@ -48,7 +48,7 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 
 ## Publicly Available Datasets
 The American Psychological Association points to [several electronically available data sets](https://www.apa.org/research/responsible/data-links)<br>
-
+The [English Lexicon Project](https://elexicon.wustl.edu/) provides reaction times and naming times for over 30,000 English words.<br>
 
 ## Useful online books
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)<br>
