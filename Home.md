@@ -46,6 +46,10 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [A ggplot2 tutorial for beautiful plotting in r ](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/)<br>
 [A cheat sheet of ggplot2 commands for quick reference](https://rstudio.com/wp-content/uploads/2016/11/ggplot2-cheatsheet-2.1.pdf)<br>
 
+## Publicly Available Datasets
+The American Psychological Association points to [several electronically available data sets](https://www.apa.org/research/responsible/data-links)<br>
+
+
 ## Useful online books
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)<br>
 [A whirlwind tour of Python](https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf)
