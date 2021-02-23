@@ -49,8 +49,10 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 ## Publicly Available Datasets
 The American Psychological Association points to [several electronically available data sets](https://www.apa.org/research/responsible/data-links)<br>
 The [English Lexicon Project](https://elexicon.wustl.edu/) provides reaction times and naming times for over 30,000 English words.<br>
-The [Human Connectome Database](https://db.humanconnectome.org/app/template/Login.vm) is free, you just have to make an account. 
-There are also several interesting datasets in the [CRAN universe](https://cran.r-project.org/web/packages/available_packages_by_name.html) as well as the [R datasets package](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/00Index.html)
+The [Human Connectome Database](https://db.humanconnectome.org/app/template/Login.vm) is free, you just have to make an account. <br>
+There are also several interesting datasets in the [CRAN universe](https://cran.r-project.org/web/packages/available_packages_by_name.html) as well as the [R datasets package](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/00Index.html)<nr>
+You can also check out the [BOLD5000 dataset](https://bold5000.github.io/), the [Common Cold Project](www.commoncoldproject.com). 
+There's great linguistic data at [TalkBank (CHILDES is part of this)](https://talkbank.org/) and [FluencyBank](http://languagefluency.umd.edu/). <br>
 
 ## Useful online books
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)<br>
