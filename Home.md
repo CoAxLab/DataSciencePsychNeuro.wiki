@@ -56,7 +56,8 @@ There's great linguistic data at [TalkBank (CHILDES is part of this)](https://ta
 
 ## Useful online books
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)<br>
-[A whirlwind tour of Python](https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf)
+[A whirlwind tour of Python](https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf) <br>
+[The good Research Code Handbook](https://goodresearch.dev/)<br>
 
 ## Advice
 [On how to learn hard things](https://jvns.ca/blog/2018/09/01/learning-skills-you-can-practice/)
