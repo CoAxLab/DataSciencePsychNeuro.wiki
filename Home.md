@@ -6,7 +6,8 @@ This Wiki will serve as a useful resource for tools associated with class lectur
 [A Github Account](http://github.com)<br>
 
 ## Useful support tools
-[RStudio](https://www.rstudio.com/): A better interactive environment than the R console<br>
+[RStudio](https://www.rstudio.com/): A better interactive environment than the R console. <br>
+[Colaboratory](https://colab.research.google.com): Run notebooks on Google's servers. <br>
 [GitKraken](https://www.gitkraken.com/): A GUI interface for Github.<br>
 [Jupyter Themes](https://github.com/dunovank/jupyter-themes): Spruce up your notebook style. Pure aesthetics. <br>
 [Latex Math Symbols Cheatsheet](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
